@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusConnect Dashboard</title>
+     <link rel="icon" type="image/png" href="https://drive.google.com/thumbnail?id=1FnXdG7aGmNNLgkQSF7leajJrgMWwGhn8&sz=w128">
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="loader.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="brand">
+
+            <img src="chitkaralogo.png"
+
+                 alt="Chitkara University logo"
+
+                 class="logo">
+
+            <h1>Campus<span>Connect</span></h1>
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html" class="active">Dashboard</a>
+
+            <a href="profile.html" class="profile-btn">Profile</a>
+
+            <a href="login.html" class="logout-btn" id="logoutBtn">Logout</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <div class="dashboard-header">
+
+            <h2>Campus Issues</h2>
+
+            <button onclick="window.location.href='create_issue.html'">
+
+                + New Issue
+
+            </button>
+
+        </div>
+
+        <div id="issues-container">
+
+            <div class="issue_box">
+                <div class="issue_bold">Issue Title:</div>
+                <div class="issue_result">Wifi not working</div>
+            </div>
+             <div class="issue_box">
+                <div class="issue_bold">Category:</div>
+                <div class="issue_result">Classroom</div>
+            </div>
+             <div class="issue_box">
+                <div class="issue_bold">Location:</div>
+                <div class="issue_result">LH-401</div>
+            </div>
+            <div class="issue_box">
+                <div class="issue_bold">Description:</div>
+                <div class="issue_result">Room 401 wifi not working</div>
+            </div>
+
+            </div>
+        </div>
+
+    </main>
+
+   
+
+</body>
+
+</html>
